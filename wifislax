@@ -1,0 +1,17 @@
+
+sudo apt install build-essential git
+git clone https://github.com/wiire-a/pixiewps.git
+cd pixiewps/src
+make
+sudo make install
+sudo apt update
+sudo apt install pixiewps
+
+slackpkg update
+slackpkg install gcc make git
+
+git clone https://github.com/wiire-a/pixiewps.git
+cd pixiewps/src
+
+
+make install
